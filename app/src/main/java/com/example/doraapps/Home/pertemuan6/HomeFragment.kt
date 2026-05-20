@@ -1,10 +1,12 @@
 package com.example.doraapps.Home.pertemuan6
 
+import android.content.Intent
 import android.os.Bundle
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
 import androidx.fragment.app.Fragment
+import com.example.doraapps.Home.pertemuan7.SevenActivity
 import com.example.doraapps.R
 import com.example.doraapps.databinding.FragmentHomeBinding
 
@@ -35,6 +37,12 @@ class HomeFragment : Fragment() {
             (activity as? MainActivityP6)?.let { mainActivity ->
                 mainActivity.binding.bottomNavigation.selectedItemId = R.id.nav_web
             }
+        }
+
+        // Tombol ke halaman Pertemuan 7 (TabLayout & RecyclerView)
+        binding.btnPertemuan7.setOnClickListener {
+            val intent = Intent(requireContext(), SevenActivity::class.java)
+            startActivity(intent)
         }
     }
 

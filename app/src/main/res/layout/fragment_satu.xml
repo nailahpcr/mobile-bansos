@@ -3,14 +3,13 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/primary_light"
     tools:context=".Home.pertemuan7.SatuFragment">
 
-    <!-- TODO: Update blank fragment layout -->
-    <TextView
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_satu"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:text="ini fragment 1"
-        android:textSize="40sp"/>
+        android:padding="8dp"
+        tools:listitem="@layout/item_list" />
 
 </FrameLayout>
