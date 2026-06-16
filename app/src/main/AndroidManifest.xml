@@ -15,6 +15,12 @@
         android:theme="@style/Theme.DoraApps"
         android:usesCleartextTraffic="true">
         <activity
+            android:name=".note.NoteFormActivity"
+            android:exported="false" />
+        <activity
+            android:name=".OnboardingActivity"
+            android:exported="false" />
+        <activity
             android:name=".Home.pertemuan6.SplashActivity"
             android:exported="true">
             <intent-filter>
@@ -31,8 +37,7 @@
             android:exported="false" /> <!-- Pertemuan 6 (Current) -->
         <activity
             android:name=".Home.pertemuan6.LoginActivity"
-            android:exported="true">
-        </activity>
+            android:exported="true"></activity>
         <activity
             android:name=".BaseActivity"
             android:exported="false" />

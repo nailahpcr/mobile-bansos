@@ -6,6 +6,7 @@ import androidx.fragment.app.Fragment
 import com.example.doraapps.List.ListFragment
 import com.example.doraapps.R
 import com.example.doraapps.databinding.ActivityMainP6Binding
+import com.example.doraapps.note.NoteFragment
 
 class MainActivityP6 : AppCompatActivity() {
     lateinit var binding: ActivityMainP6Binding
@@ -24,16 +25,20 @@ class MainActivityP6 : AppCompatActivity() {
                     loadFragment(HomeFragment())
                     true
                 }
+                R.id.nav_list -> {
+                    loadFragment(ListFragment())
+                    true
+                }
+                R.id.nav_note -> {
+                    loadFragment(NoteFragment())
+                    true
+                }
                 R.id.nav_web -> {
                     loadFragment(WebFragment())
                     true
                 }
                 R.id.nav_profile -> {
                     loadFragment(ProfileFragment())
-                    true
-                }
-                R.id.nav_list -> {
-                    loadFragment(ListFragment())
                     true
                 }
                 else -> false
